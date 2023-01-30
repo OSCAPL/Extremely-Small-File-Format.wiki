@@ -1,4 +1,4 @@
-What Extremely Small File format is and isn't
+What the Extremely Small File format is and isn't
 ----
 
 The Extremely Small File Format -- as the name suggests -- is extremely small.
